@@ -51,8 +51,8 @@ try {
   run(npm, [...npmArgs, 'install', tarball, '--ignore-scripts', '--no-audit', '--no-fund'], consumerDir);
 
   const source = `
-import { analyze, generateRectMesh } from '@jtg/xshell';
-import type { AnalysisRequest, BoundaryCondition } from '@jtg/xshell';
+import { analyze, generateRectMesh } from '@jtgtools/xshell';
+import type { AnalysisRequest, BoundaryCondition } from '@jtgtools/xshell';
 const mesh = generateRectMesh(1, 1, 1, 1, 'MITC4', { E: 30e9, nu: 0.2 }, 0.1);
 const boundaryConditions: BoundaryCondition[] = mesh.nodes.flatMap(node =>
   ([0, 1, 2, 3, 4, 5] as const).map(dof => ({ nodeId: node.id, dof, value: 0 }))
@@ -82,7 +82,7 @@ console.log('consumer analysis passed');
 
   // Execute the same consumer against the emitted JavaScript package entry.
   writeFileSync(join(consumerDir, 'smoke.mjs'), source
-    .replace("import type { AnalysisRequest, BoundaryCondition } from '@jtg/xshell';\n", '')
+    .replace("import type { AnalysisRequest, BoundaryCondition } from '@jtgtools/xshell';\n", '')
     .replace(': BoundaryCondition[]', '')
     .replace(' as const', '')
     .replace(': AnalysisRequest', ''));

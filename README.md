@@ -27,7 +27,7 @@ All public quantities use **SI units**. Node DOFs are ordered
 ## Installation
 
 ```bash
-npm install @jtg/xshell
+npm install @jtgtools/xshell
 ```
 
 xshell is ESM-only and supports Node.js 20+ and modern browser bundlers.
@@ -35,7 +35,7 @@ xshell is ESM-only and supports Node.js 20+ and modern browser bundlers.
 ## Quick start
 
 ```ts
-import { analyze, generateRectMesh } from '@jtg/xshell';
+import { analyze, generateRectMesh } from '@jtgtools/xshell';
 
 const material = { E: 30e9, nu: 0.2, rho: 2500 };
 const { nodes, elements } = generateRectMesh(

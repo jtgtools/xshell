@@ -1,5 +1,5 @@
 {
-  "name": "@jtg/xshell",
+  "name": "@jtgtools/xshell",
   "version": "0.0.1",
   "description": "TypeScript finite-element analysis engine for plates, flat shells, slabs, and mat foundations",
   "keywords": [

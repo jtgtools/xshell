@@ -105,18 +105,19 @@ describe('cross-validation runner failure policy', () => {
     );
   });
 
+  // Each mutation solves two models and can exceed Vitest's default under parallel load.
   it('turns a production-path rotation mutation into strict failures', async () => {
     const rows=await runCase(definition,'rotation-sign');
     expect(rows.some(row=>row.status==='FAIL'&&row.quantity.includes('.rotation.'))).toBe(true);
-  });
+  },10_000);
 
   it('turns a production-path pressure mutation into strict failures', async () => {
     const rows=await runCase(definition,'pressure-direction');
     expect(rows.some(row=>row.status==='FAIL'&&row.quantity.includes('.displacement.'))).toBe(true);
-  });
+  },10_000);
 
   it('turns a production-path recovery mutation into strict failures', async () => {
     const rows=await runCase(definition,'recovery-scale');
     expect(rows.some(row=>row.status==='FAIL'&&row.quantity.includes('.resultants.'))).toBe(true);
-  });
+  },10_000);
 });

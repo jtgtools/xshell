@@ -37,7 +37,7 @@ try {
   run(npm, [...npmArgs, 'install', tarball, '--ignore-scripts', '--no-audit', '--no-fund'], appDir);
   writeFileSync(join(appDir, 'index.html'), '<!doctype html><div id="status">running</div><script type="module" src="/main.js"></script>');
   writeFileSync(join(appDir, 'main.js'), `
-import { analyze, generateRectMesh } from '@jtg/xshell';
+import { analyze, generateRectMesh } from '@jtgtools/xshell';
 window.__xshellSmoke = { done: false };
 try {
   const mesh = generateRectMesh(1, 1, 1, 1, 'MITC4', { E: 30e9, nu: 0.2 }, 0.1);
