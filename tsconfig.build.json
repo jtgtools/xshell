@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "stripInternal": true,
+    "rootDir": ".",
+    "outDir": "./dist"
+  },
+  "include": [
+    "api.ts",
+    "index.ts",
+    "core/**/*.ts",
+    "elements/**/*.ts",
+    "assembly/**/*.ts",
+    "solver/**/*.ts",
+    "postprocess/**/*.ts"
+  ],
+  "exclude": ["dist", "node_modules", "test", "benchmarks", ".worktrees"]
+}

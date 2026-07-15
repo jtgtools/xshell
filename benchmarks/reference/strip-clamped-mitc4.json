@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "metadata": {
+    "caseName": "strip-clamped-mitc4",
+    "generator": "tools/reference/generateAll.ts@strict-v12",
+    "generated": "2026-07-14",
+    "solver": "CalculiX",
+    "solverVersion": "2.23",
+    "provenance": "ccx -i strip-clamped-mitc4",
+    "elementType": "S8R",
+    "xshellElementType": "MITC4",
+    "units": "SI",
+    "referenceMeshes": [
+      "48",
+      "64"
+    ],
+    "conventions": "tools/reference/CONVENTIONS.md"
+  },
+  "model": {
+    "name": "strip-clamped-mitc4",
+    "fixture": "benchmarks/reference/strip-clamped-mitc4.json",
+    "geometry": "strip",
+    "elementType": "MITC4",
+    "support": "clamped",
+    "load": "line",
+    "thickness": 0.01,
+    "xshellRefinements": [
+      48,
+      64
+    ],
+    "referenceRefinements": [
+      48,
+      64
+    ],
+    "requiredQuantities": [
+      "displacement",
+      "rotation",
+      "reactionForce",
+      "reactionMoment",
+      "resultants",
+      "stressTop",
+      "stressBot",
+      "vonMisesTop",
+      "vonMisesBot"
+    ],
+    "tags": [
+      "strip",
+      "MITC4",
+      "clamped",
+      "line-load"
+    ]
+  },
+  "tolerances": {
+    "displacement": 0.02,
+    "rotation": 0.02,
+    "reactionForce": 0.01,
+    "reactionMoment": 0.01,
+    "resultants": 0.05,
+    "stressTop": 0.05,
+    "stressBot": 0.05,
+    "vonMisesTop": 0.05,
+    "vonMisesBot": 0.05
+  },
+  "referenceConvergence": {
+    "displacement": {
+      "0.0": 0,
+      "0.1": 0,
+      "0.2": 0,
+      "1.0": 0,
+      "1.1": 0,
+      "1.2": 0,
+      "2.0": 0,
+      "2.1": 0,
+      "2.2": 0,
+      "3.0": 0,
+      "3.1": 0,
+      "3.2": 0,
+      "4.0": 0,
+      "4.1": 0,
+      "4.2": 0
+    },
+    "rotation": {
+      "0.0": 0,
+      "0.1": 0,
+      "0.2": 0,
+      "1.0": 0,
+      "1.1": 0,
+      "1.2": 0,
+      "2.0": 0,
+      "2.1": 0,
+      "2.2": 0,
+      "3.0": 0,
+      "3.1": 0,
+      "3.2": 0,
+      "4.0": 0,
+      "4.1": 0,
+      "4.2": 0
+    },
+    "reactionForce": {
+      "5.0": 0,
+      "5.1": 0,
+      "5.2": 1.705302565824243e-15
+    },
+    "reactionMoment": {
+      "5.0": 0,
+      "5.1": 0,
+      "5.2": 0
+    },
+    "resultants": {
+      "6.Nx": 0,
+      "6.Ny": 0,
+      "6.Nxy": 0,
+      "6.Mx": 0,
+      "6.My": 0,
+      "6.Mxy": 0,
+      "6.Qx": 0,
+      "6.Qy": 0,
+      "7.Nx": 0,
+      "7.Ny": 0,
+      "7.Nxy": 0,
+      "7.Mx": 0,
+      "7.My": 0,
+      "7.Mxy": 0,
+      "7.Qx": 0,
+      "7.Qy": 0,
+      "8.Nx": 0,
+      "8.Ny": 0,
+      "8.Nxy": 0,
+      "8.Mx": 0,
+      "8.My": 0,
+      "8.Mxy": 0,
+      "8.Qx": 0,
+      "8.Qy": 0,
+      "9.Nx": 0,
+      "9.Ny": 0,
+      "9.Nxy": 0,
+      "9.Mx": 0,
+      "9.My": 0,
+      "9.Mxy": 0,
+      "9.Qx": 0,
+      "9.Qy": 0,
+      "10.Nx": 0,
+      "10.Ny": 0,
+      "10.Nxy": 0,
+      "10.Mx": 0,
+      "10.My": 0,
+      "10.Mxy": 0,
+      "10.Qx": 0,
+      "10.Qy": 0
+    },
+    "stressTop": {
+      "6.xx": 0,
+      "6.yy": 0,
+      "6.xy": 0,
+      "7.xx": 0,
+      "7.yy": 0,
+      "7.xy": 0,
+      "8.xx": 0,
+      "8.yy": 0,
+      "8.xy": 0,
+      "9.xx": 0,
+      "9.yy": 0,
+      "9.xy": 0,
+      "10.xx": 0,
+      "10.yy": 0,
+      "10.xy": 0
+    },
+    "stressBot": {
+      "6.xx": 0,
+      "6.yy": 0,
+      "6.xy": 0,
+      "7.xx": 0,
+      "7.yy": 0,
+      "7.xy": 0,
+      "8.xx": 0,
+      "8.yy": 0,
+      "8.xy": 0,
+      "9.xx": 0,
+      "9.yy": 0,
+      "9.xy": 0,
+      "10.xx": 0,
+      "10.yy": 0,
+      "10.xy": 0
+    },
+    "vonMisesTop": {
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    },
+    "vonMisesBot": {
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    }
+  },
+  "probes": [
+    {
+      "id": "node-1",
+      "kind": "node",
+      "x": 0.25,
+      "y": 0.25,
+      "z": 0,
+      "quantities": {
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "node-2",
+      "kind": "node",
+      "x": 0.75,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "node-3",
+      "kind": "node",
+      "x": 1,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "node-4",
+      "kind": "node",
+      "x": 1.5,
+      "y": 0.75,
+      "z": 0,
+      "quantities": {
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "node-5",
+      "kind": "node",
+      "x": 2,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "displacement": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "support",
+      "kind": "aggregate",
+      "quantities": {
+        "reactionForce": [
+          0,
+          0,
+          999.9999999999985
+        ],
+        "reactionMoment": [
+          500,
+          -2000,
+          0
+        ]
+      }
+    },
+    {
+      "id": "element-1",
+      "kind": "element",
+      "elementId": 1935,
+      "x": 0.25,
+      "y": 0.25,
+      "z": 0,
+      "quantities": {
+        "resultants": {
+          "Nx": 0,
+          "Ny": 0,
+          "Nxy": 0,
+          "Mx": 0,
+          "My": 0,
+          "Mxy": 0,
+          "Qx": 0,
+          "Qy": 0
+        },
+        "stressTop": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "stressBot": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "vonMisesTop": 0,
+        "vonMisesBot": 0
+      }
+    },
+    {
+      "id": "element-2",
+      "kind": "element",
+      "elementId": 4015,
+      "x": 0.75,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "resultants": {
+          "Nx": 0,
+          "Ny": 0,
+          "Nxy": 0,
+          "Mx": 0,
+          "My": 0,
+          "Mxy": 0,
+          "Qx": 0,
+          "Qy": 0
+        },
+        "stressTop": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "stressBot": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "vonMisesTop": 0,
+        "vonMisesBot": 0
+      }
+    },
+    {
+      "id": "element-3",
+      "kind": "element",
+      "elementId": 4031,
+      "x": 1,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "resultants": {
+          "Nx": 0,
+          "Ny": 0,
+          "Nxy": 0,
+          "Mx": 0,
+          "My": 0,
+          "Mxy": 0,
+          "Qx": 0,
+          "Qy": 0
+        },
+        "stressTop": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "stressBot": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "vonMisesTop": 0,
+        "vonMisesBot": 0
+      }
+    },
+    {
+      "id": "element-4",
+      "kind": "element",
+      "elementId": 6111,
+      "x": 1.5,
+      "y": 0.75,
+      "z": 0,
+      "quantities": {
+        "resultants": {
+          "Nx": 0,
+          "Ny": 0,
+          "Nxy": 0,
+          "Mx": 0,
+          "My": 0,
+          "Mxy": 0,
+          "Qx": 0,
+          "Qy": 0
+        },
+        "stressTop": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "stressBot": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "vonMisesTop": 0,
+        "vonMisesBot": 0
+      }
+    },
+    {
+      "id": "element-5",
+      "kind": "element",
+      "elementId": 4079,
+      "x": 1.75,
+      "y": 0.5,
+      "z": 0,
+      "quantities": {
+        "resultants": {
+          "Nx": 0,
+          "Ny": 0,
+          "Nxy": 0,
+          "Mx": 0,
+          "My": 0,
+          "Mxy": 0,
+          "Qx": 0,
+          "Qy": 0
+        },
+        "stressTop": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "stressBot": {
+          "xx": 0,
+          "yy": 0,
+          "xy": 0
+        },
+        "vonMisesTop": 0,
+        "vonMisesBot": 0
+      }
+    }
+  ]
+}

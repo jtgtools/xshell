@@ -1,0 +1,19 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "declaration": false,
+    "noEmit": true
+  },
+  "include": [
+    "core/**/*",
+    "elements/**/*",
+    "assembly/**/*",
+    "solver/**/*",
+    "postprocess/**/*",
+    "benchmarks/crossval/**/*.ts",
+    "tools/reference/**/*.ts",
+    "test/crossval_*.test.ts",
+    "types/**/*",
+    "api.ts"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "name": "@jtg/xshell",
+  "version": "0.0.1",
+  "description": "TypeScript finite-element analysis engine for plates, flat shells, slabs, and mat foundations",
+  "keywords": [
+    "finite-element-analysis",
+    "fea",
+    "structural-analysis",
+    "structural-engineering",
+    "plates",
+    "shells",
+    "slabs",
+    "foundations",
+    "mitc4",
+    "dkt",
+    "typescript"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "benchmark": "tsx benchmarks/runner.ts",
+    "benchmark:accuracy": "tsx benchmarks/runner.ts --assert --skip-performance",
+    "benchmark:assert": "tsx benchmarks/runner.ts --assert",
+    "crossval": "tsx benchmarks/crossval/runner.ts",
+    "typecheck:crossval": "tsc -p tsconfig.crossval.json",
+    "check:errors": "node scripts/check-errors.mjs",
+    "verify": "npm run typecheck && npm run build && npm test && npm run benchmark:accuracy && npm run check:errors",
+    "smoke:package": "node scripts/package-smoke.mjs",
+    "smoke:browser": "node scripts/browser-smoke.mjs",
+    "prepack": "npm run build",
+    "prepublishOnly": "npm run verify"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "playwright": "^1.61.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5.4.0",
+    "vite": "^8.1.4",
+    "vitest": "^4.1.10"
+  }
+}
