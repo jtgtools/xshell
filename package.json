@@ -32,7 +32,8 @@
   "sideEffects": false,
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=20 <25",
+    "npm": ">=9 <13"
   },
   "publishConfig": {
     "access": "public"
@@ -55,11 +56,11 @@
     "prepublishOnly": "npm run verify"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "playwright": "^1.61.1",
-    "tsx": "^4.22.4",
-    "typescript": "^5.4.0",
-    "vite": "^8.1.4",
-    "vitest": "^4.1.10"
+    "@types/node": "22.20.1",
+    "playwright": "1.61.1",
+    "tsx": "4.22.4",
+    "typescript": "5.9.3",
+    "vite": "8.1.4",
+    "vitest": "4.1.10"
   }
 }
