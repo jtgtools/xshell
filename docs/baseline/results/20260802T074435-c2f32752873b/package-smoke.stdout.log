@@ -1,0 +1,5 @@
+
+> @jtgtools/xshell@0.0.2 smoke:package
+> node scripts/package-smoke.mjs
+
+Package smoke passed (159 tarball files, 234743 bytes).

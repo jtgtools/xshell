@@ -1,0 +1,13 @@
+
+> @jtgtools/xshell@0.0.2 test
+> vitest run
+
+
+ RUN  v4.1.10 D:/DEV/libs/xshell
+
+
+ Test Files  45 passed (45)
+      Tests  285 passed (285)
+   Start at  15:44:49
+   Duration  21.65s (transform 8.01s, setup 0ms, import 14.43s, tests 60.38s, environment 15ms)
+
