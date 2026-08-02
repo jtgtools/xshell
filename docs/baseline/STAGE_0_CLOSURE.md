@@ -2,7 +2,7 @@
 
 - Source commit (audited baseline): `b3312083b43f689fa85773b60a0e7c9cbf98145a`
 - Immutable tag: `xshell-audited-baseline-2026-08-02`
-- Closure commit: `13aaab9` (to be finalized at merge)
+- Closure commit: `150e549`
 - Approved on: `2026-08-02`
 
 ## Gate Evidence
