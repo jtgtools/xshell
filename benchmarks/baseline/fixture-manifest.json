@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "benchmarks/cases/assemblyPerf.ts",
+      "sha256": "570484e6257625e6ddbbffa61442736d244759f030542589590dd02de0165f4d"
+    },
+    {
+      "path": "benchmarks/cases/cantilever.ts",
+      "sha256": "5b3d04c5df99e784fac32cb625345b194fb99344893552a5222873155acd2be8"
+    },
+    {
+      "path": "benchmarks/cases/cooksMembrane.ts",
+      "sha256": "9ce5f17330144c177bd7f00cc2f0777f651b645dc5c528c83e95f1ca1172ea0a"
+    },
+    {
+      "path": "benchmarks/cases/diagnosticsPerf.ts",
+      "sha256": "81253234643a2ec6779024e7c0774534b2bf8e02c962b98ea4112d29d6758db0"
+    },
+    {
+      "path": "benchmarks/cases/patch.ts",
+      "sha256": "10b243003e47328d9d54d48c56f787b50afcf16d7df5651dff604f5aef003b61"
+    },
+    {
+      "path": "benchmarks/cases/solverPerf.ts",
+      "sha256": "228937f8ad0002e731d7b0811262dedc0ee0ee8828bf662ad2f27ab89ac0d18f"
+    },
+    {
+      "path": "benchmarks/cases/ssPlate.ts",
+      "sha256": "51417b085abd017e046d156cab816ff69818314ff86be901a2622be4a1f08bf3"
+    },
+    {
+      "path": "benchmarks/cases/validatePerf.ts",
+      "sha256": "153284491e5e764d34a04180c1150c3adbb793c1751191d792b6fdb9d06748f0"
+    },
+    {
+      "path": "benchmarks/crossval/MUTATION_DRILLS.md",
+      "sha256": "4b8b176322fc6d11ea6ac31fa441195691589fa3db3c697e155b912c1eecd017"
+    },
+    {
+      "path": "benchmarks/crossval/cases.ts",
+      "sha256": "ce07ddce0ca9ae298e1608722ea2749d023c0649c57a4549e2e5829032a9e63d"
+    },
+    {
+      "path": "benchmarks/crossval/compare.ts",
+      "sha256": "0456affe73e8d0fb53e3d0eef60e7b587fcc7d4226f7db55c01bf54bb2c9308c"
+    },
+    {
+      "path": "benchmarks/crossval/fixture.ts",
+      "sha256": "634b008c84c218f8200984c5a681593366d973f2d177a145767fbb58c9d91d8d"
+    },
+    {
+      "path": "benchmarks/crossval/modelBuilders.ts",
+      "sha256": "c45f6dbb32d29baf47dfe0f79835a364383727c3fe962bf9aa8d76290cafb652"
+    },
+    {
+      "path": "benchmarks/crossval/mutations.ts",
+      "sha256": "ff4d6b176cf3747111f81b2a6e78e19966b8e72a4ef403a902d2d192bcc94864"
+    },
+    {
+      "path": "benchmarks/crossval/reactions.ts",
+      "sha256": "e8602d8f26bbf8e9aa16afafe9abba77349a237ef6927b855a5ec1e604f531a7"
+    },
+    {
+      "path": "benchmarks/crossval/recovery.ts",
+      "sha256": "a84cabfb77fb516eb0250e473c492d555c0b07e3a54b3543bf4edfb6541ec1e7"
+    },
+    {
+      "path": "benchmarks/crossval/runner.ts",
+      "sha256": "2bf94054bf977859e94a851d39eba3cfc6d05e482d4ec7435d7651297dc46df6"
+    },
+    {
+      "path": "benchmarks/crossval/symmetry.ts",
+      "sha256": "7bc4370ed363a3a278fa59115f015fc2c9f6cd7d67f7cdfdaed2dd5fdcbec7c0"
+    },
+    {
+      "path": "benchmarks/reference/folded-mitc4.json",
+      "sha256": "0e3c5ad83ca7523d17fee23764be4e3ec4e320b26780aa3d80ed32f4d6a3785e"
+    },
+    {
+      "path": "benchmarks/reference/folded-point-mitc4.json",
+      "sha256": "5e1e14aaf6d4f37dc7ba5840301a50012fe42d71de314a1558480ed31d833af9"
+    },
+    {
+      "path": "benchmarks/reference/l-plate-dkt.json",
+      "sha256": "8302c7175826e584361c6ed1115eebd02322fa506981514420149322944e623c"
+    },
+    {
+      "path": "benchmarks/reference/l-plate-mitc4.json",
+      "sha256": "50e26aa85a401a2071f57f5b6f2bdf35c80e0caf3920a429fbfde339739117ff"
+    },
+    {
+      "path": "benchmarks/reference/mat-pedestal-winkler.json",
+      "sha256": "5d75e239931fdad89a0002620529a6e64eb8c737d3740595d033d3bcca636418"
+    },
+    {
+      "path": "benchmarks/reference/mat-settlement-mitc4.json",
+      "sha256": "8448444689792b66508202bfe69943048aab4d1d4c61c2761111d8b06ccfa6d4"
+    },
+    {
+      "path": "benchmarks/reference/mat-springs.json",
+      "sha256": "1677b7aec8beed198c7c9bcbf455a75b04bfb31b1d1ff7d38c098c582e3c585b"
+    },
+    {
+      "path": "benchmarks/reference/polygon-dkt.json",
+      "sha256": "3ce41b7b3a3ae270695be2668f7d620cd789628c6efe5725a731d32138163d47"
+    },
+    {
+      "path": "benchmarks/reference/polygon-point-supports.json",
+      "sha256": "c138affd5f1db56cda1090ad65061040cf85050fae16bcc967668c7c6295c336"
+    },
+    {
+      "path": "benchmarks/reference/rotated-square.json",
+      "sha256": "87c431429203c7cb66a1f54f2f57b0671cf5d11d0ec4355b49568851e43af491"
+    },
+    {
+      "path": "benchmarks/reference/rotated-strip.json",
+      "sha256": "7619f7db745af4f4c6b93c6f7a4054354aef0ee80f1ab14d719d44c3ad6f5b69"
+    },
+    {
+      "path": "benchmarks/reference/square-clamped-dkt.json",
+      "sha256": "d168fadacff1980c51b2b36a8bd6dbbb6da550837bada5b6820a23d54a38d3d3"
+    },
+    {
+      "path": "benchmarks/reference/square-clamped-mitc4-half.json",
+      "sha256": "e78d4303a3d8c2152cfe77891b50a981f4f70602982348a4ca8d50ec8b90450e"
+    },
+    {
+      "path": "benchmarks/reference/square-clamped-mitc4-thin.json",
+      "sha256": "593f6767a22202fc6e24b1f8c3b229aa1a8613ef401e0d9156f00b18eb143f7a"
+    },
+    {
+      "path": "benchmarks/reference/square-mixed.json",
+      "sha256": "a435e99409a304659c66dcc65cdf5edc56d601dd67e96784e026ccc335364f2a"
+    },
+    {
+      "path": "benchmarks/reference/square-ss-dkt.json",
+      "sha256": "2011d4f908c2ba98e8707313c192343ae92fe9f66efb735afb7ac461ddd3e191"
+    },
+    {
+      "path": "benchmarks/reference/square-ss-mitc4-thick.json",
+      "sha256": "51cadf0ab084d59b4935134de73c95dd777a818403a21ceedd3a875556af374f"
+    },
+    {
+      "path": "benchmarks/reference/square-ss-mitc4-very-thin.json",
+      "sha256": "5dd16984a871a974baff2155c9a709e2f03eff736133da253c79f524e4f41323"
+    },
+    {
+      "path": "benchmarks/reference/strip-body-load.json",
+      "sha256": "0d74a86c7497562c31173eedd4d020d8e0d8246df0b97b0afd0dc81188eea1a4"
+    },
+    {
+      "path": "benchmarks/reference/strip-clamped-mitc4.json",
+      "sha256": "eb3affb0052f03f2ea33bc5fefcbfe84a13a4f321bdb4f95b4613c2982858217"
+    },
+    {
+      "path": "benchmarks/reference/strip-edge-moment-dkt.json",
+      "sha256": "4fe3baa20313ba77955c0a8b4abace20aceaa0839b26fd3a76979f78119d6d37"
+    },
+    {
+      "path": "benchmarks/reference/strip-mixed-edge.json",
+      "sha256": "5d616d79200774296ab85528fbb4a9ed29829abfe498368311b29a932523b618"
+    },
+    {
+      "path": "benchmarks/reference/strip-settlement.json",
+      "sha256": "72ed6086e51966c96265865da898e20dbc9cace3b3ef7434083709625a6947dc"
+    },
+    {
+      "path": "benchmarks/reference/strip-ss-mitc4.json",
+      "sha256": "f532e294ea4a7c41c902ee6e317fe4cf185c2fe524547dfe2623879b3040e8ff"
+    },
+    {
+      "path": "benchmarks/runner.ts",
+      "sha256": "0a154b5d4e958249a41cf65c7c16cebbb113218af15393ab33c8451a779cbd98"
+    },
+    {
+      "path": "benchmarks/utils/analytical.ts",
+      "sha256": "1bfa592710eb744cb52e71cf68cc3ca72d6cae54743382bcf538a4653d43365c"
+    },
+    {
+      "path": "benchmarks/utils/analyzeSingle.ts",
+      "sha256": "5e0d2b1d0e3bcd0c67f80f82c628507f3fcf294024ef2086dae7c2fab8e1d8c6"
+    },
+    {
+      "path": "benchmarks/utils/report.ts",
+      "sha256": "f26bd088f439bcdbe1a9d657875d98a851a175e83aaa86d34bfc6b5a87009ea6"
+    }
+  ]
+}
