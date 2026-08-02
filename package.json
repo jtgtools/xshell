@@ -54,6 +54,7 @@
     "evidence:baseline": "node scripts/capture-baseline-evidence.mjs",
     "verify:static": "npm run check:traceability && node scripts/check-line-endings.mjs && npm run check:errors && npm run typecheck && npm run build",
     "verify:pr": "npm run verify:static && npm test && npm run benchmark:accuracy && npm run smoke:package",
+    "gate:stage0": "node scripts/check-release-gate.mjs --stage 0",
     "verify": "npm run typecheck && npm run build && npm test && npm run benchmark:accuracy && npm run check:errors",
     "smoke:package": "node scripts/package-smoke.mjs",
     "smoke:browser": "node scripts/browser-smoke.mjs",
