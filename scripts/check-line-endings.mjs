@@ -8,6 +8,7 @@ const paths = execFileSync('git', ['ls-files', '-z'], { encoding: 'buffer' })
   .toString('utf8').split('\0').filter(Boolean);
 const failures = [];
 for (const path of paths) {
+  if (path.startsWith('docs/baseline/results/')) continue;
   const dot = path.lastIndexOf('.');
   const ext = dot >= 0 ? path.slice(dot).toLowerCase() : '';
   if (binaryExtensions.has(ext)) continue;

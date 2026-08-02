@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "nodeRequired": ">=20 <25",
+  "packageManager": "npm@11.12.1",
+  "tools": {
+    "@types/node": "22.20.1",
+    "playwright": "1.61.1",
+    "tsx": "4.22.4",
+    "typescript": "5.9.3",
+    "vite": "8.1.4",
+    "vitest": "4.1.10"
+  }
+}

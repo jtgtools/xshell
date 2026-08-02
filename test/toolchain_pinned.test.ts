@@ -6,7 +6,7 @@ describe('toolchain pinning', () => {
   const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
 
   it('pins exact devDependency versions (no ranges)', () => {
-    const ranges = Object.entries(pkg.devDependencies ?? {}).filter(([, v]) => /^[~^]/.test(v));
+    const ranges = Object.entries(pkg.devDependencies ?? {}).filter(([, v]) => /^[~^]/.test(v as string));
     expect(ranges).toEqual([]);
   });
 

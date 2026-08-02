@@ -1,6 +1,6 @@
 import { createRequire } from 'node:module';
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 
 const require = createRequire(import.meta.url);
 const pkg = JSON.parse(readFileSync('package.json', 'utf8'));
@@ -39,4 +39,11 @@ if (failures.length) {
   console.error(failures.join('\n'));
   process.exit(1);
 }
+mkdirSync('docs/baseline', { recursive: true });
+writeFileSync('docs/baseline/toolchain.json', `${JSON.stringify({
+  schemaVersion: 1,
+  nodeRequired: pkg.engines.node,
+  packageManager: pkg.packageManager,
+  tools: Object.fromEntries(Object.entries(pkg.devDependencies)),
+}, null, 2)}\n`);
 console.log(`toolchain OK: node ${process.version}, npm ${npmVersion}`);

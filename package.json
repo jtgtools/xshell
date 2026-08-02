@@ -31,6 +31,7 @@
   ],
   "sideEffects": false,
   "license": "MIT",
+  "packageManager": "npm@11.12.1",
   "engines": {
     "node": ">=20 <25",
     "npm": ">=9 <13"
@@ -51,6 +52,8 @@
     "check:errors": "node scripts/check-errors.mjs",
     "check:traceability": "node scripts/check-traceability.mjs",
     "evidence:baseline": "node scripts/capture-baseline-evidence.mjs",
+    "verify:static": "npm run check:traceability && node scripts/check-line-endings.mjs && npm run check:errors && npm run typecheck && npm run build",
+    "verify:pr": "npm run verify:static && npm test && npm run benchmark:accuracy && npm run smoke:package",
     "verify": "npm run typecheck && npm run build && npm test && npm run benchmark:accuracy && npm run check:errors",
     "smoke:package": "node scripts/package-smoke.mjs",
     "smoke:browser": "node scripts/browser-smoke.mjs",
