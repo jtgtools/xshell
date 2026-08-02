@@ -49,6 +49,7 @@
     "crossval": "tsx benchmarks/crossval/runner.ts",
     "typecheck:crossval": "tsc -p tsconfig.crossval.json",
     "check:errors": "node scripts/check-errors.mjs",
+    "check:traceability": "node scripts/check-traceability.mjs",
     "verify": "npm run typecheck && npm run build && npm test && npm run benchmark:accuracy && npm run check:errors",
     "smoke:package": "node scripts/package-smoke.mjs",
     "smoke:browser": "node scripts/browser-smoke.mjs",

@@ -1,0 +1,41 @@
+Gate ID,Stage,Area,Gate condition,Requirement IDs,Evidence/Test,Consequence
+G0-01,Stage 0,Source baseline,Audited commit tagged and immutable baseline recorded,REL-001,Tag/manifest review,Blocking
+G0-02,Stage 0,Line endings,LF normalization and clean Linux/Windows checkout,REL-001,REL-0001,Blocking
+G0-03,Stage 0,Toolchain,Node/npm/TS/test tools pinned,REL-002,REL-0001,Blocking
+G0-04,Stage 0,Fixtures,Baseline fixture/benchmark checksums retained,VNV-002,Manifest verification,Blocking
+G0-05,Stage 0,Traceability,All audit findings mapped to requirements/tests/gates,VNV-001,REL-0002,Blocking
+G0-06,Stage 0,CI,Required PR jobs active and protected,REL-003,Settings/evidence review,Blocking
+G1-01,Stage 1,Non-finite input,All public numeric fields reject non-finite values,SAF-001;VNV-003,VAL-0001,Blocking
+G1-02,Stage 1,DOF safety,No invalid DOF accepted or aliased,SAF-003,VAL-0002,Blocking
+G1-03,Stage 1,Typed errors,No native operational error escapes public paths,SAF-011;SAF-012,VAL-0005,Blocking
+G1-04,Stage 1,MITC4 objectivity,Six rigid modes and distorted rigid rotation pass,NUM-001;VNV-005,ELM-0001;ELM-0002,Blocking
+G1-05,Stage 1,MITC4 completeness,Membrane patch limits pass,NUM-004;VNV-006,ELM-0003,Blocking
+G1-06,Stage 1,Drilling default,Parameter study approved,NUM-005,ELM-0004,Blocking
+G1-07,Stage 1,Contact result integrity,No stale/nonconverged ordinary result,CNT-001;CNT-002,CON-0001;CON-0002,Blocking
+G1-08,Stage 1,Final finite gate,Fault injection cannot yield successful non-finite output,SAF-010,ELM-0005;SLV-0001,Blocking
+G1-09,Stage 1,Reference regression,Existing valid strict fixtures have no unapproved regression,VNV-003,Targeted crossval run,Blocking
+G1-10,Stage 1,Release wording,Safety release remains prerelease with limitations,REL-005,Release review,Blocking
+G2-01,Stage 2,Critical/high closure,No unresolved Critical/High in supported scope,REL-007,Traceability/issue review,Blocking
+G2-02,Stage 2,Schema v2,Runtime/types/migration approved,API-006;API-012;API-013,RES-0003;PKG-0001,Blocking
+G2-03,Stage 2,DKT shear,Unsupported quantity is absent and enforced,NUM-007;NUM-008,ELM-0006,Blocking
+G2-04,Stage 2,Support forces,All force families reported without double count,RES-001;RES-005;RES-006;RES-007,ASM-0001..ASM-0005,Blocking
+G2-05,Stage 2,Equilibrium,Force/moment hard limits pass combined matrix,RES-002;RES-004,RES-0002,Blocking
+G2-06,Stage 2,PCG integrity,IC/Jacobi pairing and termination tests pass,SOL-002;SOL-003;SOL-004,SLV-0002..SLV-0005,Blocking
+G2-07,Stage 2,Exact IDs,Large IDs round-trip through all results/envelopes,API-009;RES-008,RES-0001;MET-0003,Blocking
+G2-08,Stage 2,Resources,Memory estimate/calibration and hard limits pass,SOL-007;PERF-003,SLV-0006,Blocking
+G2-09,Stage 2,Cancellation,Bounded cancellation evidence complete,SOL-011;PERF-005,SLV-0007,Blocking
+G2-10,Stage 2,Public helpers,Mesh helpers reject malformed data,API-010,VAL-0007,Blocking
+G2-11,Stage 2,Cook convergence,"5% finest mesh and decreasing error, or capability removed/enforced",NUM-012,ANA-0001,Blocking
+G2-12,Stage 2,Strict crossval,Mandatory campaign PASS with classified statuses,VNV-010,CV-0001;CV-0002,Blocking
+G2-13,Stage 2,Package smoke,Clean consumer passes,REL-008,PKG-0001,Blocking
+G2-14,Stage 2,Browser smoke,Real worker and typed errors pass,VNV-010,PKG-0002,Blocking
+G2-15,Stage 2,Performance envelope,Direct/iterative qualification published,PERF-006,PER-0002;PER-0003,Blocking
+G2-16,Stage 2,Governance docs,Changelog/security/contribution/support/limitations complete,REL-009;REL-010,Repository/doc review,Blocking
+G2-17,Stage 2,Release artifacts,Manifest and checksums complete from tested commit,REL-008,REL-0003,Blocking
+G3-01,Stage 3,Reference regeneration,Pinned CalculiX references reproducible,VNV-014,CV-0004,Blocking
+G3-02,Stage 3,Independent evidence,Second evidence source per major claim,VNV-015,CV-0005,Blocking
+G3-03,Stage 3,Mutation assurance,Seeded critical defects detected,VNV-016,REL-0004,Blocking
+G3-04,Stage 3,Conditioning/performance,Long/difficult campaign complete,PERF-007;SOL-013,Controlled performance suite,Blocking
+G3-05,Stage 3,Independent reviews,Formulation and implementation reviews signed,REL-012,Review records,Blocking
+G3-06,Stage 3,Reproducibility,Independent reviewer reproduces evidence,VNV-017,REL-0005,Blocking
+G3-07,Stage 3,Claims,No certification claim without named external completion,REL-014,Release claim review,Blocking
