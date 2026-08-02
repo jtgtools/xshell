@@ -1,0 +1,55 @@
+
+> @jtgtools/xshell@0.0.2 benchmark:accuracy
+> tsx benchmarks/runner.ts --assert --skip-performance
+
+# xshell Benchmark Report
+Generated: 2026-08-02
+
+| Case | Element | Mesh | Metric | Value | Reference | Ratio | Pass |
+|------|---------|------|--------|-------|-----------|-------|------|
+| σ_x membrane (MITC4) | MITC4 | 1 element | max_rel_error | 5.8208e-12 | 1.0000e-10 | 0.0582 | ✓ |
+| σ_x membrane (MITC4) | MITC4 | 1 element | max_abs_error | 5.8208e-12 | 1.0000e-12 | 5.8208 | ✓ |
+| σ_y membrane (MITC4) | MITC4 | 1 element | max_rel_error | 5.8208e-12 | 1.0000e-10 | 0.0582 | ✓ |
+| σ_y membrane (MITC4) | MITC4 | 1 element | max_abs_error | 5.8208e-12 | 1.0000e-12 | 5.8208 | ✓ |
+| τ_xy membrane (MITC4) | MITC4 | 1 element | max_rel_error | 0.0000e+0 | 1.0000e-10 | 0.0000 | ✓ |
+| τ_xy membrane (MITC4) | MITC4 | 1 element | max_abs_error | 0.0000e+0 | 1.0000e-12 | 0.0000 | ✓ |
+| M_x bending (MITC4) | MITC4 | 1 element | max_rel_error | 1.0605e-14 | 1.0000e-10 | 0.0001 | ✓ |
+| M_x bending (MITC4) | MITC4 | 1 element | max_abs_error | 1.0605e-14 | 1.0000e-12 | 0.0106 | ✓ |
+| M_y bending (MITC4) | MITC4 | 1 element | max_rel_error | 2.1210e-14 | 1.0000e-10 | 0.0002 | ✓ |
+| M_y bending (MITC4) | MITC4 | 1 element | max_abs_error | 2.1210e-14 | 1.0000e-12 | 0.0212 | ✓ |
+| M_xy bending (MITC4) | MITC4 | 1 element | max_rel_error | 3.3307e-16 | 1.0000e-10 | 0.0000 | ✓ |
+| M_xy bending (MITC4) | MITC4 | 1 element | max_abs_error | 3.3307e-16 | 1.0000e-12 | 0.0003 | ✓ |
+| σ_x membrane (DKT) | DKT | 1 element | max_rel_error | 1.4552e-16 | 1.0000e-10 | 0.0000 | ✓ |
+| σ_x membrane (DKT) | DKT | 1 element | max_abs_error | 1.4552e-11 | 1.0000e-12 | 14.5519 | ✓ |
+| σ_y membrane (DKT) | DKT | 1 element | max_rel_error | 1.4552e-16 | 1.0000e-10 | 0.0000 | ✓ |
+| σ_y membrane (DKT) | DKT | 1 element | max_abs_error | 1.4552e-11 | 1.0000e-12 | 14.5519 | ✓ |
+| τ_xy membrane (DKT) | DKT | 1 element | max_rel_error | 0.0000e+0 | 1.0000e-10 | 0.0000 | ✓ |
+| τ_xy membrane (DKT) | DKT | 1 element | max_abs_error | 0.0000e+0 | 1.0000e-12 | 0.0000 | ✓ |
+| M_x bending (DKT) | DKT | 1 element | max_rel_error | 4.4409e-16 | 1.0000e-10 | 0.0000 | ✓ |
+| M_x bending (DKT) | DKT | 1 element | max_abs_error | 4.4409e-16 | 1.0000e-12 | 0.0004 | ✓ |
+| M_y bending (DKT) | DKT | 1 element | max_rel_error | 4.4409e-16 | 1.0000e-10 | 0.0000 | ✓ |
+| M_y bending (DKT) | DKT | 1 element | max_abs_error | 4.4409e-16 | 1.0000e-12 | 0.0004 | ✓ |
+| M_xy bending (DKT) | DKT | 1 element | max_rel_error | 0.0000e+0 | 1.0000e-10 | 0.0000 | ✓ |
+| M_xy bending (DKT) | DKT | 1 element | max_abs_error | 0.0000e+0 | 1.0000e-12 | 0.0000 | ✓ |
+| σ_x membrane (MITC4, distorted) | MITC4 | 1 element | max_rel_error | 1.4552e-11 | 1.0000e-10 | 0.1455 | ✓ |
+| σ_x membrane (MITC4, distorted) | MITC4 | 1 element | max_abs_error | 5.8208e-11 | 1.0000e-12 | 58.2077 | ✓ |
+| M_x bending (MITC4, distorted) | MITC4 | 1 element | max_rel_error | 6.4414e-14 | 1.0000e-10 | 0.0006 | ✓ |
+| M_x bending (MITC4, distorted) | MITC4 | 1 element | max_abs_error | 6.4414e-14 | 1.0000e-12 | 0.0644 | ✓ |
+| M_xy bending (MITC4, distorted) | MITC4 | 1 element | max_rel_error | 7.8994e-14 | 1.0000e-10 | 0.0008 | ✓ |
+| M_xy bending (MITC4, distorted) | MITC4 | 1 element | max_abs_error | 7.8994e-14 | 1.0000e-12 | 0.0790 | ✓ |
+| SS plate | MITC4 | 4×4 | w_center | 2.1691e-4 | 2.2180e-4 | 0.9779 | ✓ |
+| SS plate | MITC4 | 8×8 | w_center | 2.2094e-4 | 2.2180e-4 | 0.9961 | ✓ |
+| SS plate | MITC4 | 16×16 | w_center | 2.2197e-4 | 2.2180e-4 | 1.0007 | ✓ |
+| SS plate | MITC4 | 32×32 | w_center | 2.2248e-4 | 2.2180e-4 | 1.0030 | ✓ |
+| Cantilever inPlane | MITC4 | 40×2 | uy_tip | 1.9153e-5 | 2.0156e-5 | 0.9502 | ✓ |
+| Cantilever outOfPlane | MITC4 | 40×2 | uz_tip | -1.9793e-3 | 2.0002e-3 | 0.9896 | ✓ |
+| SS plate | DKT | 4×4 | w_center | 2.1292e-4 | 2.2180e-4 | 0.9599 | ✓ |
+| SS plate | DKT | 8×8 | w_center | 2.1968e-4 | 2.2180e-4 | 0.9904 | ✓ |
+| SS plate | DKT | 16×16 | w_center | 2.2128e-4 | 2.2180e-4 | 0.9976 | ✓ |
+| SS plate | DKT | 32×32 | w_center | 2.2167e-4 | 2.2180e-4 | 0.9994 | ✓ |
+| Cantilever inPlane | DKT | 40×2 | uy_tip | 1.9205e-5 | 2.0156e-5 | 0.9528 | ✓ |
+| Cantilever outOfPlane | DKT | 40×2 | uz_tip | -1.9779e-3 | 2.0002e-3 | 0.9889 | ✓ |
+| Cook's Membrane | MITC4 | 16×16 | tip_uy | 1.6444e+1 | 2.3960e+1 | 0.6863 | ✓ |
+| Cook's Membrane | DKT | 16×16 | tip_uy | 1.6541e+1 | 2.3960e+1 | 0.6904 | ✓ |
+
+**Result: 29/29 cases passed**

@@ -1,0 +1,5 @@
+
+> @jtgtools/xshell@0.0.2 smoke:browser
+> node scripts/browser-smoke.mjs
+
+Browser worker smoke passed (executionMode=worker, typed remote errors restored).

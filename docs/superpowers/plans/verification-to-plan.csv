@@ -1,0 +1,65 @@
+Test ID,Stage,Plan file,Task(s),Verification item,Requirement IDs,Acceptance
+VAL-0001,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,2;3;4;5;13,Adversarial numeric-field inventory,SAF-001;VNV-013;SAF-007;SAF-008;SAF-009,Every public numeric field rejects NaN and infinities before numerical phase
+VAL-0002,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,4;13,DOF boundary and alias regression,SAF-003;API-001;SAF-002,All DOF-bearing variants reject values outside integer 0..5
+VAL-0003,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,2;3;4;5,Unknown-key and discriminator mutation suite,SAF-004;API-001,Every public record/union rejects unknown keys/types
+VAL-0004,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,3,Material admissibility matrix,SAF-005;SAF-006,Invalid isotropic/orthotropic domains throw ValidationError
+VAL-0005,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,1;6;13,Inline/worker malformed-input parity,SAF-011;API-005,Same typed class/code/path; no native error
+VAL-0006,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,3;5;6,Normalization immutability/default equivalence,API-003;API-004,Input unchanged and paths receive one normalized default set
+VAL-0007,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,13,generateRectMesh/importMesh adversarial suite,API-010,Helpers reject invalid counts/sizes/material/type
+ELM-0001,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,8;9,MITC4 six rigid-body modes regular square,NUM-001;VNV-005;VNV-004,Normalized energy/residual pass
+ELM-0002,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,8;9,MITC4 rigid rotation skew/distorted/rotated,NUM-001;NUM-003,No artificial energy; matrix has compatible coupling
+ELM-0003,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,8;9,MITC4 membrane patch matrix,NUM-004;VNV-006,Relative strain/resultant error <=1e-9
+ELM-0004,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,10,Drilling parameter study,NUM-005;DOC-002,Approved default satisfies all accuracy/stability/conditioning gates
+ELM-0005,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,7,Non-finite intermediate fault injection,NUM-006;SAF-010,Typed failure before successful result
+ELM-0006,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,2,DKT shear unavailable contract,NUM-007;API-007,"Q fields absent, metadata unsupported, envelope validation enforced"
+ELM-0007,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,Material/modifier/rotation invariance,NUM-010;NUM-011,Assembly and recovery consistent under transformations
+ANA-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,Cook membrane 4x4-32x32 convergence,NUM-012,Finest error <=5% and decreasing from 16x16
+ASM-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,3;6,Prescribed reaction equilibrium,RES-001;RES-003,Force/moment residual pass
+ASM-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,3;6,Nodal spring force equilibrium,RES-001;RES-003,Reported spring force reconciles total
+ASM-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,4;6,Winkler foundation equilibrium and p/k identity,RES-005;RES-003,Foundation forces and uniform displacement correct
+ASM-0004,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,4;6,Line spring segment force/equilibrium,RES-006;RES-003,No double count and uniform identity passes
+ASM-0005,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,5;6,Rigid link/MPC/skew reaction reconstruction,RES-007;RES-003,Physical equilibrium passes
+SLV-0001,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,7,Solver final finite/residual gate,SOL-001,Non-finite or excessive residual cannot report success
+SLV-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,8,Incomplete Cholesky SPD corpus,SOL-003,Positive pivots or documented fallback
+SLV-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,8,Audit ILU-indefinite counterexample,SOL-003;SOL-004,PCG never receives indefinite ILU preconditioner
+SLV-0004,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,9,PCG termination matrix,SOL-004;SOL-005;SOL-006,Convergence/noncurvature/stagnation/divergence/exhaustion classified
+SLV-0005,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,6;9,Direct-versus-PCG structural agreement,SOL-010,Displacement/support-force limits pass
+SLV-0006,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;16,Memory estimator calibration,SOL-007;PERF-003;SAF-013,Estimate with factor covers isolated peak across corpus
+SLV-0007,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,11,Cancellation interval tests,SOL-011;PERF-005,Bounded work-unit checks and worker hard cancel
+CON-0001,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,12;13,One-iteration full uplift regression,CNT-001;CNT-002,Throws; no stale CaseResult
+CON-0002,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,12;13,Released-support mechanism,CNT-003,Typed mechanism/contact failure
+CON-0003,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,11;12,Complementarity finite exact-state cases,CNT-004;CNT-005,Final violation passes and all state finite
+CON-0004,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,12,Cycle/stagnation termination,CNT-006;CNT-007,Typed reason and history metadata
+CON-0005,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,12,Line contact mesh refinement,CNT-008,Published convergence/limitation evidence
+RES-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,7,Large exact element IDs,API-009;RES-008,IDs above 2^31 and max safe integer round-trip
+RES-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,6,Combined load/support equilibrium matrix,RES-002;RES-004;SAF-014,Hard residual thresholds pass
+RES-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,1,Schema v2 runtime/type correspondence,API-006;RES-009;API-008,Declarations and runtime exact
+MET-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,Global translation invariance,NUM-011,Physical results unchanged
+MET-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,Proper global rotation covariance,NUM-011,Energy/scalars invariant and vectors/tensors rotate
+MET-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,7;14,Element order/ID metamorphism,NUM-011;API-009,Physical results unchanged and IDs exact
+CV-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,15,Per-case isolation/checkpoint runner,VNV-008;VNV-009,Timeout preserves completed checkpoints and status
+CV-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,15;17;19,Mandatory existing strict fixture campaign,VNV-010,"All mandatory cases PASS, not timeout/skip"
+CV-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14;15,Independent-code dependency check,VNV-011,Independent tests import no production formulation helpers
+CV-0004,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,2;3,CalculiX 2.23 regeneration,VNV-014,Binary/input/raw/parser provenance complete
+CV-0005,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,4,Additional independent reference coverage,VNV-015,Each major claim has second evidence source
+PER-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,13;16,Validation scaling 1x/2x/4x,PERF-002,No quadratic trend
+PER-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;16,Direct approximately 100k-DOF qualification,PERF-006,Time/memory/accuracy/report retained
+PER-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;16,Iterative approximately 150k-DOF qualification,PERF-006,Iterations/time/memory/residual retained
+PER-0004,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,15;16,Heavy-case timeout and resume,PERF-004,Bounded status and progress retained
+PKG-0001,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,17;19,Clean npm pack consumer,REL-008;API-013,Package contents/types/runtime solve pass
+PKG-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,17;19,Browser real-worker smoke,API-005;VNV-010,Solve and typed remote error pass
+REL-0001,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,2;3,Clean cross-platform checkout/toolchain manifest,REL-001;REL-002,No line-ending diff; versions pinned
+REL-0002,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,5;8,Traceability consistency,VNV-001;REL-004,"No orphan audit finding, requirement, mandatory test, or gate"
+REL-0003,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,19,Release artifact reproducibility,REL-008;REL-013,Rebuilt artifacts match or differences documented
+REL-0004,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,6,Mutation/seeded-defect campaign,VNV-016;SAF-015,Critical defect classes are detected
+REL-0005,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,14,Independent evidence dry run,VNV-017;DOC-006,Reviewer reproduces bundle without source archaeology
+VAL-0008,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;13,Analysis option boundary and incompatible-combination matrix,API-011,"Every option range, integer rule, and unsupported combination is enforced"
+ELM-0008,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,5;14,Future DKT shear recovery design gate,NUM-013,"No native DKT shear is introduced without separate derivation, convergence, and independent evidence"
+SLV-0008,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10,Solver selection and hard-resource decision table,SOL-008;SOL-009,"Auto/direct/iterative choices honor retained DOFs, fill, memory, contact, and hard limits"
+SLV-0009,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,9,Diagnostic enrichment failure preservation,SOL-012,Diagnostic failure never masks authoritative solver/singularity error
+SLV-0010,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,7,Sparsity key exactness boundary,SOL-015,Collision-free keying or deterministic rejection before exact-integer ceiling
+CON-0006,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,7,Certification contact benchmark campaign,CNT-009,"Uplift, partial contact, recontact, symmetry, refinement, and difficult active sets pass"
+ANA-0002,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,Benchmark report classification,VNV-007,"Accuracy, convergence, invariance, performance, and known limitations are reported separately"
+PER-0000,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,6;8,Baseline timing evidence report,PERF-001,Raw environment-specific timings are retained without universal pass claims
+REL-0006,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,1;5;13,Archived schema and formulation documentation audit,API-014;NUM-014,Versioned schemas and complete formulation assumptions are present in evidence bundle
+REL-0007,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,9,Supported-platform determinism and variation study,SOL-014,Exact determinism or bounded documented floating-point variation is demonstrated

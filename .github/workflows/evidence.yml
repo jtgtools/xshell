@@ -1,0 +1,66 @@
+name: Evidence
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'
+permissions:
+  contents: read
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run benchmark:assert
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: performance-log
+          path: |
+            docs/baseline/results/**/*.log
+            docs/baseline/results/**/summary.json
+          if-no-files-found: ignore
+  crossval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run crossval
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crossval-log
+          path: |
+            docs/baseline/results/**/*.log
+            docs/baseline/results/**/summary.json
+          if-no-files-found: ignore
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install chromium --with-deps
+      - run: npm run smoke:browser
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-smoke-log
+          path: |
+            docs/baseline/results/**/*.log
+            docs/baseline/results/**/summary.json
+          if-no-files-found: ignore

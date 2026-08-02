@@ -1,0 +1,8 @@
+
+> @jtgtools/xshell@0.0.2 build
+> npm run clean && tsc -p tsconfig.build.json
+
+
+> @jtgtools/xshell@0.0.2 clean
+> node -e "require('node:fs').rmSync('dist',{recursive:true,force:true})"
+

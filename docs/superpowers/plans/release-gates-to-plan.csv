@@ -1,0 +1,41 @@
+Gate ID,Stage,Plan file,Prerequisite task(s),Gate evaluation task,Area,Gate condition,Evidence/Test,Consequence
+G0-01,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,1,8,Source baseline,Audited commit tagged and immutable baseline recorded,Tag/manifest review,Blocking
+G0-02,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,2,8,Line endings,LF normalization and clean Linux/Windows checkout,REL-0001,Blocking
+G0-03,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,3,8,Toolchain,Node/npm/TS/test tools pinned,REL-0001,Blocking
+G0-04,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,4,8,Fixtures,Baseline fixture/benchmark checksums retained,Manifest verification,Blocking
+G0-05,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,5,8,Traceability,All audit findings mapped to requirements/tests/gates,REL-0002,Blocking
+G0-06,Stage 0,2026-08-02-xshell-stage-0-baseline-plan.md,7,8,CI,Required PR jobs active and protected,Settings/evidence review,Blocking
+G1-01,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,2;3;4;5;13,15,Non-finite input,All public numeric fields reject non-finite values,VAL-0001,Blocking
+G1-02,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,4;13,15,DOF safety,No invalid DOF accepted or aliased,VAL-0002,Blocking
+G1-03,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,1;6;13,15,Typed errors,No native operational error escapes public paths,VAL-0005,Blocking
+G1-04,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,8;9,15,MITC4 objectivity,Six rigid modes and distorted rigid rotation pass,ELM-0001;ELM-0002,Blocking
+G1-05,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,8;9,15,MITC4 completeness,Membrane patch limits pass,ELM-0003,Blocking
+G1-06,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,10,15,Drilling default,Parameter study approved,ELM-0004,Blocking
+G1-07,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,11;12;13,15,Contact result integrity,No stale/nonconverged ordinary result,CON-0001;CON-0002,Blocking
+G1-08,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,7;13,15,Final finite gate,Fault injection cannot yield successful non-finite output,ELM-0005;SLV-0001,Blocking
+G1-09,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,13,15,Reference regression,Existing valid strict fixtures have no unapproved regression,Targeted crossval run,Blocking
+G1-10,Stage 1,2026-08-02-xshell-stage-1-production-safety-plan.md,14,15,Release wording,Safety release remains prerelease with limitations,Release review,Blocking
+G2-01,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18,19,Critical/high closure,No unresolved Critical/High in supported scope,Traceability/issue review,Blocking
+G2-02,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,1;17;18,19,Schema v2,Runtime/types/migration approved,RES-0003;PKG-0001,Blocking
+G2-03,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,2,19,DKT shear,Unsupported quantity is absent and enforced,ELM-0006,Blocking
+G2-04,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,3;4;5;6,19,Support forces,All force families reported without double count,ASM-0001..ASM-0005,Blocking
+G2-05,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,6,19,Equilibrium,Force/moment hard limits pass combined matrix,RES-0002,Blocking
+G2-06,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,8;9,19,PCG integrity,IC/Jacobi pairing and termination tests pass,SLV-0002..SLV-0005,Blocking
+G2-07,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,7;14,19,Exact IDs,Large IDs round-trip through all results/envelopes,RES-0001;MET-0003,Blocking
+G2-08,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;16,19,Resources,Memory estimate/calibration and hard limits pass,SLV-0006,Blocking
+G2-09,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,11,19,Cancellation,Bounded cancellation evidence complete,SLV-0007,Blocking
+G2-10,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,13,19,Public helpers,Mesh helpers reject malformed data,VAL-0007,Blocking
+G2-11,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,14,19,Cook convergence,"5% finest mesh and decreasing error, or capability removed/enforced",ANA-0001,Blocking
+G2-12,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,15;17,19,Strict crossval,Mandatory campaign PASS with classified statuses,CV-0001;CV-0002,Blocking
+G2-13,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,17,19,Package smoke,Clean consumer passes,PKG-0001,Blocking
+G2-14,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,17,19,Browser smoke,Real worker and typed errors pass,PKG-0002,Blocking
+G2-15,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,10;16,19,Performance envelope,Direct/iterative qualification published,PER-0002;PER-0003,Blocking
+G2-16,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,18,19,Governance docs,Changelog/security/contribution/support/limitations complete,Repository/doc review,Blocking
+G2-17,Stage 2,2026-08-02-xshell-stage-2-professional-v1-plan.md,17;19,19,Release artifacts,Manifest and checksums complete from tested commit,REL-0003,Blocking
+G3-01,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,2;3,14,Reference regeneration,Pinned CalculiX references reproducible,CV-0004,Blocking
+G3-02,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,4,14,Independent evidence,Second evidence source per major claim,CV-0005,Blocking
+G3-03,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,6,14,Mutation assurance,Seeded critical defects detected,REL-0004,Blocking
+G3-04,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,9;10,14,Conditioning/performance,Long/difficult campaign complete,Controlled performance suite,Blocking
+G3-05,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,5;12,14,Independent reviews,Formulation and implementation reviews signed,Review records,Blocking
+G3-06,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,11;13;14,14,Reproducibility,Independent reviewer reproduces evidence,REL-0005,Blocking
+G3-07,Stage 3,2026-08-02-xshell-stage-3-certification-evidence-plan.md,14,14,Claims,No certification claim without named external completion,Release claim review,Blocking

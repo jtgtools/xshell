@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "runId": "20260802T044629-c2f32752873b",
+  "sourceCommit": "c2f32752873b519c57ca15f8ee7a399da5140c50",
+  "dirty": true,
+  "startedAt": "2026-08-02T04:46:29.061Z",
+  "endedAt": "2026-08-02T04:46:29.256Z",
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.15.0",
+  "cpuModel": "unknown",
+  "logicalCpuCount": 12,
+  "totalMemoryBytes": 16869351424,
+  "commands": [
+    {
+      "id": "typecheck",
+      "status": "infrastructureError",
+      "wallTimeMs": 7,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\typecheck.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\typecheck.stderr.log"
+    },
+    {
+      "id": "build",
+      "status": "infrastructureError",
+      "wallTimeMs": 2,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\build.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\build.stderr.log"
+    },
+    {
+      "id": "tests",
+      "status": "infrastructureError",
+      "wallTimeMs": 3,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\tests.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\tests.stderr.log"
+    },
+    {
+      "id": "benchmark-accuracy",
+      "status": "infrastructureError",
+      "wallTimeMs": 2,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\benchmark-accuracy.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\benchmark-accuracy.stderr.log"
+    },
+    {
+      "id": "benchmark-assert",
+      "status": "infrastructureError",
+      "wallTimeMs": 2,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\benchmark-assert.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\benchmark-assert.stderr.log"
+    },
+    {
+      "id": "crossval",
+      "status": "infrastructureError",
+      "wallTimeMs": 4,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\crossval.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\crossval.stderr.log"
+    },
+    {
+      "id": "package-smoke",
+      "status": "infrastructureError",
+      "wallTimeMs": 3,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\package-smoke.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\package-smoke.stderr.log"
+    },
+    {
+      "id": "browser-smoke",
+      "status": "infrastructureError",
+      "wallTimeMs": 4,
+      "stdoutLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\browser-smoke.stdout.log",
+      "stderrLog": "docs\\baseline\\results\\20260802T044628-c2f32752873b\\browser-smoke.stderr.log"
+    }
+  ]
+}

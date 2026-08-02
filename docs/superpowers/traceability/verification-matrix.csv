@@ -1,0 +1,76 @@
+Test ID,Requirement IDs,Stage,Verification item,Method,Acceptance,Audit finding(s)
+VAL-0001,SAF-001;VNV-013;SAF-007;SAF-008;SAF-009,Stage 1,Adversarial numeric-field inventory,Automated,Every public numeric field rejects NaN and infinities before numerical phase,P0-01
+VAL-0002,SAF-003;API-001;SAF-002,Stage 1,DOF boundary and alias regression,Automated,All DOF-bearing variants reject values outside integer 0..5,P0-02
+VAL-0003,SAF-004;API-001,Stage 1,Unknown-key and discriminator mutation suite,Automated,Every public record/union rejects unknown keys/types,P0-02;P1-07
+VAL-0004,SAF-005;SAF-006,Stage 1,Material admissibility matrix,Automated,Invalid isotropic/orthotropic domains throw ValidationError,P0-01
+VAL-0005,SAF-011;API-005,Stage 1,Inline/worker malformed-input parity,Automated,Same typed class/code/path; no native error,P0-05
+VAL-0006,API-003;API-004,Stage 1,Normalization immutability/default equivalence,Automated,Input unchanged and paths receive one normalized default set,P0-01;P0-05
+VAL-0007,API-010,Stage 2,generateRectMesh/importMesh adversarial suite,Automated,Helpers reject invalid counts/sizes/material/type,P1-07
+ELM-0001,NUM-001;VNV-005;VNV-004,Stage 1,MITC4 six rigid-body modes regular square,Automated,Normalized energy/residual pass,P0-03
+ELM-0002,NUM-001;NUM-003,Stage 1,MITC4 rigid rotation skew/distorted/rotated,Automated,No artificial energy; matrix has compatible coupling,P0-03
+ELM-0003,NUM-004;VNV-006,Stage 1,MITC4 membrane patch matrix,Automated,Relative strain/resultant error <=1e-9,P0-03
+ELM-0004,NUM-005;DOC-002,Stage 1,Drilling parameter study,Campaign,Approved default satisfies all accuracy/stability/conditioning gates,P0-03;P2-01
+ELM-0005,NUM-006;SAF-010,Stage 1,Non-finite intermediate fault injection,Automated,Typed failure before successful result,P0-01
+ELM-0006,NUM-007;API-007,Stage 2,DKT shear unavailable contract,Automated,"Q fields absent, metadata unsupported, envelope validation enforced",P1-01
+ELM-0007,NUM-010;NUM-011,Stage 2,Material/modifier/rotation invariance,Automated,Assembly and recovery consistent under transformations,P2-02
+ANA-0001,NUM-012,Stage 2,Cook membrane 4x4-32x32 convergence,Campaign,Finest error <=5% and decreasing from 16x16,P2-01
+ASM-0001,RES-001;RES-003,Stage 2,Prescribed reaction equilibrium,Automated,Force/moment residual pass,P1-02
+ASM-0002,RES-001;RES-003,Stage 2,Nodal spring force equilibrium,Automated,Reported spring force reconciles total,P1-02
+ASM-0003,RES-005;RES-003,Stage 2,Winkler foundation equilibrium and p/k identity,Automated,Foundation forces and uniform displacement correct,P1-02
+ASM-0004,RES-006;RES-003,Stage 2,Line spring segment force/equilibrium,Automated,No double count and uniform identity passes,P1-02
+ASM-0005,RES-007;RES-003,Stage 2,Rigid link/MPC/skew reaction reconstruction,Automated,Physical equilibrium passes,P1-02
+SLV-0001,SOL-001,Stage 1,Solver final finite/residual gate,Automated,Non-finite or excessive residual cannot report success,P0-01
+SLV-0002,SOL-003,Stage 2,Incomplete Cholesky SPD corpus,Automated,Positive pivots or documented fallback,P1-03
+SLV-0003,SOL-003;SOL-004,Stage 2,Audit ILU-indefinite counterexample,Automated,PCG never receives indefinite ILU preconditioner,P1-03
+SLV-0004,SOL-004;SOL-005;SOL-006,Stage 2,PCG termination matrix,Automated,Convergence/noncurvature/stagnation/divergence/exhaustion classified,P1-03;P1-06
+SLV-0005,SOL-010,Stage 2,Direct-versus-PCG structural agreement,Campaign,Displacement/support-force limits pass,P1-03
+SLV-0006,SOL-007;PERF-003;SAF-013,Stage 2,Memory estimator calibration,Campaign,Estimate with factor covers isolated peak across corpus,P1-05
+SLV-0007,SOL-011;PERF-005,Stage 2,Cancellation interval tests,Automated/Performance,Bounded work-unit checks and worker hard cancel,P2-04
+CON-0001,CNT-001;CNT-002,Stage 1,One-iteration full uplift regression,Automated,Throws; no stale CaseResult,P0-04
+CON-0002,CNT-003,Stage 1,Released-support mechanism,Automated,Typed mechanism/contact failure,P0-04
+CON-0003,CNT-004;CNT-005,Stage 1,Complementarity finite exact-state cases,Automated,Final violation passes and all state finite,P0-04
+CON-0004,CNT-006;CNT-007,Stage 2,Cycle/stagnation termination,Automated,Typed reason and history metadata,P0-04;P1-06
+CON-0005,CNT-008,Stage 2,Line contact mesh refinement,Campaign,Published convergence/limitation evidence,P2-05
+RES-0001,API-009;RES-008,Stage 2,Large exact element IDs,Automated,IDs above 2^31 and max safe integer round-trip,P1-04
+RES-0002,RES-002;RES-004;SAF-014,Stage 2,Combined load/support equilibrium matrix,Campaign,Hard residual thresholds pass,P1-02
+RES-0003,API-006;RES-009;API-008,Stage 2,Schema v2 runtime/type correspondence,Automated,Declarations and runtime exact,P1-01;P1-02;P1-04
+MET-0001,NUM-011,Stage 2,Global translation invariance,Automated,Physical results unchanged,P0-03
+MET-0002,NUM-011,Stage 2,Proper global rotation covariance,Automated,Energy/scalars invariant and vectors/tensors rotate,P0-03
+MET-0003,NUM-011;API-009,Stage 2,Element order/ID metamorphism,Automated,Physical results unchanged and IDs exact,P1-04
+CV-0001,VNV-008;VNV-009,Stage 2,Per-case isolation/checkpoint runner,Automated,Timeout preserves completed checkpoints and status,P2-06
+CV-0002,VNV-010,Stage 2,Mandatory existing strict fixture campaign,Campaign,"All mandatory cases PASS, not timeout/skip",P1-08
+CV-0003,VNV-011,Stage 2,Independent-code dependency check,Static/Review,Independent tests import no production formulation helpers,P1-08
+CV-0004,VNV-014,Stage 3,CalculiX 2.23 regeneration,Campaign,Binary/input/raw/parser provenance complete,P1-08
+CV-0005,VNV-015,Stage 3,Additional independent reference coverage,Review/Campaign,Each major claim has second evidence source,P1-08
+PER-0001,PERF-002,Stage 2,Validation scaling 1x/2x/4x,Performance,No quadratic trend,P1-06
+PER-0002,PERF-006,Stage 2,Direct approximately 100k-DOF qualification,Performance,Time/memory/accuracy/report retained,P1-05
+PER-0003,PERF-006,Stage 2,Iterative approximately 150k-DOF qualification,Performance,Iterations/time/memory/residual retained,P1-06
+PER-0004,PERF-004,Stage 2,Heavy-case timeout and resume,Performance,Bounded status and progress retained,P1-06;P2-06
+PKG-0001,REL-008;API-013,Stage 2,Clean npm pack consumer,Automated,Package contents/types/runtime solve pass,P1-08
+PKG-0002,API-005;VNV-010,Stage 2,Browser real-worker smoke,Automated,Solve and typed remote error pass,P0-05;P1-08
+REL-0001,REL-001;REL-002,Stage 0,Clean cross-platform checkout/toolchain manifest,Automated/Review,No line-ending diff; versions pinned,P2-07;P2-08
+REL-0002,VNV-001;REL-004,Stage 0,Traceability consistency,Automated,"No orphan audit finding, requirement, mandatory test, or gate",ALL
+REL-0003,REL-008;REL-013,Stage 2,Release artifact reproducibility,Campaign,Rebuilt artifacts match or differences documented,P2-08
+REL-0004,VNV-016;SAF-015,Stage 3,Mutation/seeded-defect campaign,Campaign,Critical defect classes are detected,P1-08
+REL-0005,VNV-017;DOC-006,Stage 3,Independent evidence dry run,External review,Reviewer reproduces bundle without source archaeology,P2-08
+VAL-0008,API-011,Stage 2,Analysis option boundary and incompatible-combination matrix,Automated,"Every option range, integer rule, and unsupported combination is enforced",P0-01;P1-06
+ELM-0008,NUM-013,Stage 3,Future DKT shear recovery design gate,Design/Review,"No native DKT shear is introduced without separate derivation, convergence, and independent evidence",P1-01
+SLV-0008,SOL-008;SOL-009,Stage 2,Solver selection and hard-resource decision table,Automated,"Auto/direct/iterative choices honor retained DOFs, fill, memory, contact, and hard limits",P1-05;P1-06
+SLV-0009,SOL-012,Stage 2,Diagnostic enrichment failure preservation,Automated,Diagnostic failure never masks authoritative solver/singularity error,P0-05
+SLV-0010,SOL-015,Stage 2,Sparsity key exactness boundary,Automated/Static,Collision-free keying or deterministic rejection before exact-integer ceiling,P2-03
+CON-0006,CNT-009,Stage 3,Certification contact benchmark campaign,Campaign,"Uplift, partial contact, recontact, symmetry, refinement, and difficult active sets pass",P0-04;P2-05
+ANA-0002,VNV-007,Stage 2,Benchmark report classification,Automated,"Accuracy, convergence, invariance, performance, and known limitations are reported separately",P2-01
+PER-0000,PERF-001,Stage 0,Baseline timing evidence report,Performance/Review,Raw environment-specific timings are retained without universal pass claims,P1-06
+REL-0006,API-014;NUM-014,Stage 3,Archived schema and formulation documentation audit,Review,Versioned schemas and complete formulation assumptions are present in evidence bundle,P2-01;P2-08
+REL-0007,SOL-014,Stage 3,Supported-platform determinism and variation study,Campaign,Exact determinism or bounded documented floating-point variation is demonstrated,P2-08
+VAL-0009,API-002,Stage 1,Validation error snapshot suite,Automated,Representative invalid requests report a stable JSON-like path reason expected constraint and value category,P0-05
+ELM-0009,NUM-002,Stage 1,MITC4 compatible-spin drilling derivation,Automated,Stiffness and recovery rows match the compatible-spin gamma formulation by independent derivation,P0-03
+RES-0004,NUM-009,Stage 2,Nodal recovery labeling test,Automated,Nodal stress output is labeled visualization-grade unless a verified recovery method is selected,P2-02
+RES-0005,RES-010,Stage 3,External equilibrium reconciliation,Automated,Representative load/support/constraint combinations reconcile with an external independent script,P1-02
+MET-0004,VNV-012,Stage 2,Tolerance manifest audit,Automated,Every benchmark tolerance states absolute/relative formula reference provenance numerical rationale and release status,P2-01
+REL-0008,REL-006,Stage 2,Versioning and schema freeze audit,Review,Professional v1.0 uses semantic versioning publishes a changelog and freezes schemaVersion 2,P2-08
+REL-0009,REL-011,Stage 3,Certification bundle audit,Review,Release bundles contain requirement risk verification test-result reference-provenance and deviation records,P2-08
+DOC-0001,DOC-001,Stage 1,Validation documentation review,Review,Validation rules and error paths are documented with invalid/valid examples,P0-01;P0-05
+DOC-0002,DOC-003,Stage 2,Support-forces documentation review,Review,Manual distinguishes prescribed reactions elastic support forces contact forces and equilibrium totals,P1-02
+DOC-0003,DOC-004,Stage 2,DKT limitation documentation review,Review,DKT transverse shear and nodal stress recovery limitations appear adjacent to relevant API fields and examples,P1-01;P2-02
+DOC-0004,DOC-005,Stage 2,Performance context documentation review,Review,Performance statements state hardware runtime model class solver memory and conditioning context,P1-05;P1-06
